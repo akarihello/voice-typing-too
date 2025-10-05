@@ -1,0 +1,21 @@
+# Python Byte-code files
+# Pythonが実行時に自動生成するファイル (.pycやフォルダ)
+*.pyc
+__pycache__/
+
+# Environment and Data files
+# 仮想環境のフォルダ (Python開発で一般的に使用)
+venv/
+.venv/
+
+# External packages/dependencies folder
+# 外部パッケージのインストール先
+sitepackages/
+
+# IDE files (VS Code)
+# VS Codeが生成する設定ファイル (個人の設定なので共有不要)
+.vscode/
+
+# Build artifacts
+# ビルド時に生成される一時ファイルやログファイル
+*.log
